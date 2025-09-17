@@ -1,0 +1,133 @@
+*{
+/* margin: 0%;
+padding: 0%; */
+background-color:rgb(rgb(202, 74, 74), rgb(43, 212, 43), blue)rgb(rgb(202, 177, 177), rgb(82, 167, 82), rgb(10, 10, 141));
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+color:darkmagenta;
+    /* color: blue; */
+    font-weight: 900;
+    font-style: italic;
+font-size: 90px;
+margin-top: 1px;
+}
+body{
+     margin: 0%;
+padding: 0%; 
+}
+.main{
+     background-color:transparent;
+    box-shadow: 8px 8px 8px rgb(121, 130, 139);
+    border: 3px solid white;
+    border-radius: 10px;
+    box-shadow: 1px grey;
+   padding: 25px;
+   box-sizing: border-box;
+
+}
+.hello{
+     min-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:linear-gradient(to right bottom,lightblue, lightcoral );
+}
+
+/* body{
+    background: linear-gradient( to right bottom,#45c5d8,white);
+} */
+.row{
+     display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.box{
+
+padding: 5px;
+margin-left:45px ;
+}
+.box button{
+    margin: 2px;
+    border-radius: 15px;
+border: 0cap;
+padding: 12px;
+background-color:darkmagenta;
+font-size: medium;
+color: white;
+margin-left: 15px;
+}
+.box img{
+   display: flex;
+    justify-content:center;
+    align-items: center;
+    margin-left: 30px;
+}
+.box h1{
+    /* color: white; */
+    font-weight: 400;
+    font-style: italic;
+font-size: 35px;
+
+}
+.result{
+   display: flex;
+    justify-content:center;
+    align-items: center;  
+    background-color: blueviolet;
+  margin-left:35%;
+  margin-right: 22%;
+  margin-top: 2em;
+  padding: 5px;
+   border-radius: 15px;
+border: 0cap;
+padding: 12px;
+background-color:darkmagenta;
+font-size: medium;
+color: white;
+
+}
+@media screen and (max-width:475px){
+    /* .heading{
+    margin-left: 25%;
+} */
+.box button{
+    padding: 8px;
+}
+
+.box h1{
+    /* color: white; */
+    font-weight: 100;
+    font-style: italic;
+font-size:30px;
+color:darkmagenta;
+}
+}
+@media screen and (max-width:385px){
+        .heading{
+ font-weight: 600;
+    font-style: italic;
+font-size: 60px;
+margin-top: 1px;
+} 
+.box h1{
+    /* color: white; */
+    font-weight: 100;
+    font-style: italic;
+font-size:20px;
+color:darkmagenta;
+}
+.box img{
+   display: flex;
+    justify-content:center;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 13px;
+}
+.box button{
+    margin-left: 5px;
+}
+}
